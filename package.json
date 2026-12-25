@@ -1,0 +1,13 @@
+{
+  "name": "lukeist",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node tools/dev.mjs",
+    "samples": "node tools/dev.mjs --samples 200",
+    "check": "node build.mjs && node tools/check.mjs"
+  },
+  "dependencies": { "sharp": "0.35.6" }
+}
